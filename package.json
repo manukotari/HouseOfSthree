@@ -1,0 +1,27 @@
+{
+  "name": "house-of-sthree",
+  "version": "1.0.0",
+  "description": "A traditional saree E-Commerce Web Application with Android/iOS mobile apps featuring AR virtual try-on",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo 'Development scripts will be added'",
+    "build": "echo 'Build scripts will be added'",
+    "test": "echo 'Test scripts will be added'",
+    "lint": "echo 'Linting scripts will be added'"
+  },
+  "keywords": [
+    "saree",
+    "ecommerce",
+    "augmented-reality",
+    "mobile-app",
+    "firebase",
+    "stripe"
+  ],
+  "author": "Manu Kotari",
+  "license": "MIT",
+  "dependencies": {
+    "firebase": "^latest",
+    "stripe": "^latest"
+  },
+  "devDependencies": {}
+}
